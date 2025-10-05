@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <title>欢迎来到我的网站！！！</title>
+        <style>
+            body{
+                background-color: white;
+                color:  black;
+                text-align: center;
+            }
+            #a{
+                display: contents;
+                justify-content: center;
+                align-items: center;
+            }
+            textarea{resize: none;}
+            
+        </style>
+    </head>
+    <body>
+        <div id="a">
+        <h1>
+        <marquee> 感谢您为我做评价！</marquee>
+        </h1>
+        </div>
+        <h2>请结合<strong>实际</strong>完成下面的问题:</h2>
+        <form action="https://github.com/luoxiaohei11/-.git" method="get">
+            <label>性别：</label>
+            <input type="radio" name="genber" id="genber1"> 
+            <label for="genber1">男</label>
+
+            <input type="radio" name="genber" id="genber2"> 
+            <label for="genber2">女</label>
+
+            <input type="radio" name="genber" id="genber3"> 
+            <label for="genber3">其他</label> 
+            <br><br>
+
+            <label>与我的关系：</label>
+            <input type="text" placeholder="请输入您与我的关系">
+            <br><br>
+
+            <label>您印象中的我：</label> 
+            <label for="impression1" >外向</label>
+            <input type="checkbox" name="impression" id="impression1">
+            <label for="impression2">内向</label>
+            <input type="checkbox" name="impression" id="impression2">
+            <label for="impression3">活泼</label>
+            <input type="checkbox" name="impression" id="impression3">
+            <label for="impression4">文静</label>
+            <input type="checkbox" name="impression" id="impression4">
+            <label for="impression5">其他</label>
+            <input type="checkbox" name="impression" id="impression5" > 
+            <input type="text" onclick="impression5_qt_cin()">
+            <br><br><br>
+
+            <label>对我的描述：</label>
+            <br>
+            <textarea cols="30" rows="10" placeholder="填写1~3句话即可"></textarea>
+            <br><br><br>    
+
+            <input type="submit">
+
+             <script> 
+             let p = false;
+                function impression5_qt_cin(){
+                    if(p==false){
+                        p=true;
+                         document.getElementById('impression5').checked = p ;
+                    }
+                }
+            </script>
+
+        </form>
+    </body>
+</html>
